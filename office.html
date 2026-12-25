@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#002b66">
+<meta name="robots" content="noindex">
+<title>Site QR complaints | Belgaum Territory office</title>
+<link rel="icon" href="favicon.png">
+<style>
+:root{--navy:#002b66;--blue:#0044a8;--gold:#fdb813;--ink:#14213a;--mute:#56637a;--line:#d5dce8;--bg:#eef2f8;--ok:#0b6b45;--bad:#b3261e;--amb:#8a5300}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{font:15px/1.45 Inter,"Noto Sans","Noto Sans Kannada","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold)}
+.bar{max-width:1360px;margin:auto;padding:10px 18px;display:flex;align-items:center;gap:12px}
+.bar img{width:38px;height:38px;border-radius:8px;background:#fff}
+.bar b{font-size:16.5px;line-height:1.2;display:block}.bar span{font-size:13px;opacity:.85}
+.bar nav{margin-left:auto;display:flex;gap:8px}
+.bar nav button{border:1px solid #ffffff80;border-radius:8px;height:40px;padding:0 13px;font-weight:600;color:#fff;white-space:nowrap}
+main{max-width:1360px;margin:auto;padding:18px;display:grid;gap:14px}
+main>*{min-width:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px}
+.nums{display:grid;grid-template-columns:repeat(5,1fr)}
+.nums div{padding:14px 18px}.nums div+div{border-left:1px solid var(--line)}
+.nums strong{display:block;font-size:28px;line-height:1.15;font-variant-numeric:tabular-nums}
+.nums span{color:var(--mute);font-size:13.5px}
+.nums .hot strong{color:var(--bad)}
+.filters{padding:12px;display:grid;grid-template-columns:1.7fr repeat(6,1fr) auto;gap:10px;align-items:end}
+.filters label{font-size:13px;color:var(--mute);display:grid;gap:4px;min-width:0}
+.filters input,.filters select,.login input,dialog select,dialog textarea{border:1.5px solid #9aa7bd;border-radius:8px;height:42px;padding:0 10px;background:#fff;width:100%;color:var(--ink);font-size:15px}
+.btn{background:var(--blue);color:#fff;border-radius:8px;min-height:42px;padding:0 16px;font-weight:600}
+.btn.alt{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
+.btn[disabled]{opacity:.55}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{font-size:13px;text-align:left;color:var(--mute);font-weight:600;padding:11px 12px;border-bottom:1px solid var(--line)}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f5f8fd}
+tbody tr:last-child td{border-bottom:0}
+td small,.sm{color:var(--mute);font-size:13px;display:block}
+td .ref{color:var(--blue);font-weight:600;padding:0;text-align:left;font-variant-numeric:tabular-nums}
+.clip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.st{font-weight:600;font-size:14px;white-space:nowrap}
+.st::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:currentColor;margin-right:6px}
+.st.Open{color:var(--bad)}.st.In{color:var(--amb)}.st.Closed{color:var(--ok)}.st.Received{color:var(--mute)}
+.side{display:grid;gap:14px}
+.side section{padding:14px 16px}
+h2{font-size:15.5px;margin-bottom:10px}
+.b{display:grid;grid-template-columns:1fr auto;gap:2px 10px;margin-bottom:10px;font-size:14px;width:100%;text-align:left}
+.b i{grid-column:1/-1;height:7px;border-radius:4px;background:#dfe7f5;overflow:hidden}
+.b i::after{content:"";display:block;height:100%;width:var(--w);background:var(--blue)}
+.b b{font-variant-numeric:tabular-nums}
+.empty{padding:40px 18px;text-align:center;color:var(--mute)}
+.login{max-width:380px;margin:9vh auto 0;padding:24px;display:grid;gap:14px}
+.login label{display:grid;gap:5px;font-weight:600}
+.err{color:var(--bad);font-weight:600}
+dialog{border:0;border-radius:14px;padding:0;width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;color:var(--ink)}
+dialog::backdrop{background:#001a40a6}
+.dh{background:var(--navy);color:#fff;padding:14px 18px;display:flex;gap:12px;align-items:start}
+.dh h1{font-size:18px;line-height:1.3;overflow-wrap:anywhere}.dh button{margin-left:auto;color:#fff;font-size:24px;line-height:1;width:40px;height:40px;flex:none}
+.db{padding:18px;display:grid;gap:14px}
+.db>*{min-width:0}
+dl{display:grid;grid-template-columns:130px 1fr;gap:7px 12px}dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.msg{background:var(--bg);border-radius:10px;padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.pics{display:flex;gap:10px;flex-wrap:wrap}.pics img{max-width:100%;max-height:300px;border-radius:10px;border:1px solid var(--line)}
+dialog select,dialog textarea{font-weight:400}
+.b{padding:0}
+dialog textarea{height:auto;min-height:84px;padding:10px;resize:vertical}
+dialog label{display:grid;gap:5px;font-weight:600}
+.act{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:12px}
+a{color:var(--blue);font-weight:600}
+@media(max-width:1080px){.filters{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){main{padding:12px}.nums{grid-template-columns:repeat(3,1fr)}.nums div{padding:12px}.nums div:nth-child(4){border-left:0}.nums div:nth-child(n+4){border-top:1px solid var(--line)}.nums strong{font-size:23px}
+.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.side{grid-template-columns:1fr}
+thead{display:none}table,tbody,tr,td{display:block}td{border:0;padding:2px 14px}tr{border-bottom:1px solid var(--line);padding:11px 0}tbody tr:last-child{border:0}dl{grid-template-columns:105px 1fr}.bar span{display:none}}
+</style>
+</head>
+<body>
+<header><div class="bar"><img src="icon-192.png" alt=""><div><b>Site QR complaints</b><span id="who">Belgaum Territory office</span></div>
+<nav id="nav" hidden><button id="re">Refresh</button><button id="out">Sign out</button></nav></div></header>
+<main>
+<form class="panel login" id="login">
+  <h1 style="font-size:21px">Territory office sign in</h1>
+  <label>User ID<input id="u" autocomplete="username" autocapitalize="none" required></label>
+  <label>Password<input id="p" type="password" autocomplete="current-password" required></label>
+  <p class="err" id="le" role="alert" hidden></p><button class="btn">Sign in</button>
+</form>
+<div id="dash" hidden style="display:grid;gap:14px">
+  <section class="panel nums" id="nums" aria-label="Summary"></section>
+  <section class="panel filters">
+    <label>Search<input id="q" type="search" placeholder="Reference, outlet, RO ID, mobile, text"></label>
+    <label>Period<select id="fd"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="0">All time</option></select></label>
+    <label>Type<select id="ft"><option value="">All</option><option>Complaint</option><option>Feedback</option></select></label>
+    <label>Category<select id="fc"><option value="">All</option></select></label>
+    <label>Status<select id="fs"><option value="">All</option><option>Open</option><option>In progress</option><option>Closed</option></select></label>
+    <label>Sales area<select id="fa"><option value="">All</option></select></label>
+    <label>Location check<select id="fl"><option value="">All</option><option>At site</option><option>Near site</option><option>Not at site</option><option>Location off</option></select></label>
+    <button class="btn alt" id="csv">Export CSV</button>
+  </section>
+  <p class="err" id="de" role="alert" hidden></p>
+  <div class="grid"><section class="panel" id="list"></section>
+  <aside class="side"><section class="panel"><h2 id="bh">Complaints by type</h2><div id="bt"></div></section><section class="panel"><h2>Outlets with most complaints</h2><div id="bo"></div></section></aside></div>
+</div>
+</main>
+<dialog id="dlg"></dialog>
+<script src="config.js"></script>
+<script>
+const API=(window.SITE_QR||{}).API_URL,$=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ss={get(){try{return sessionStorage.getItem('sq_tok')}catch(e){return null}},set(v){try{v?sessionStorage.setItem('sq_tok',v):sessionStorage.removeItem('sq_tok')}catch(e){}}};
+let token=ss.get(),data=[],shown=[],max=100;
+const when=x=>x?new Date(x).toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'numeric',minute:'2-digit'}):'';
+const E={bad_login:'User ID or password is wrong.',locked:'Too many wrong attempts. Try again after 15 minutes.',signed_out:'Your session has ended. Sign in again.',remark_needed:'Write what was done before closing the complaint.'};
+async function api(b){
+  if(!API)throw Error('Not connected yet. Paste the Apps Script URL in site/config.js.');
+  let r;try{r=await(await fetch(API,{method:'POST',body:JSON.stringify(b)})).json()}catch(e){throw Error('Could not reach the server. Check your internet and try again.')}
+  if(!r.ok){if(r.error==='signed_out'&&b.action!=='login')signOut(E.signed_out);throw Error(E[r.error]||'The server could not do this ('+r.error+'). Try again.')}
+  return r;
+}
+const say=(el,m)=>{el=$(el);if(el){el.hidden=!m;el.textContent=m||''}};
+function signOut(m){token=null;ss.set();data=[];if($('#dlg').open)$('#dlg').close();$('#dash').hidden=true;$('#nav').hidden=true;$('#login').hidden=false;$('#who').textContent='Belgaum Territory office';say('#le',m)}
+$('#login').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;b.textContent='Signing in…';say('#le');
+  try{const r=await api({action:'login',user:$('#u').value,password:$('#p').value});token=r.token;ss.set(token);$('#p').value='';await load()}catch(x){say('#le',x.message)}b.disabled=false;b.textContent='Sign in'};
+$('#out').onclick=()=>signOut();
+$('#re').onclick=async e=>{e.target.disabled=true;e.target.textContent='Refreshing…';await load().catch(()=>{});e.target.disabled=false;e.target.textContent='Refresh'};
+async function load(){
+  let r;try{r=await api({action:'list',token})}catch(x){say('#de',x.message);throw x}
+  data=r.entries;say('#de',r.total>data.length?`Showing the latest ${data.length} of ${r.total} entries. The Google Sheet has all of them.`:'');
+  $('#login').hidden=true;$('#dash').hidden=false;$('#nav').hidden=false;$('#who').textContent=r.name+' · '+(r.scope==='ALL'?'All sales areas':r.scope);
+  const a=$('#fa'),v=a.value;a.innerHTML='<option value="">All</option>'+[...new Set(data.map(x=>x.area))].sort().map(x=>`<option>${esc(x)}</option>`).join('');a.value=v;if(a.selectedIndex<0)a.value='';
+  const k=$('#fc'),w=k.value;k.innerHTML='<option value="">All</option>'+[...new Set(data.map(x=>x.category).filter(Boolean))].sort().map(x=>`<option>${esc(x)}</option>`).join('');k.value=w;if(k.selectedIndex<0)k.value='';
+  draw();
+}
+const head=x=>`Rating ${esc(x.rating)} of 5`;
+function draw(){
+  const q=$('#q').value.trim().toLowerCase(),days=+$('#fd').value,from=days?Date.now()-days*864e5:0,ft=$('#ft').value,fs=$('#fs').value,fa=$('#fa').value,fc=$('#fc').value,fl=$('#fl').value;
+  shown=data.filter(x=>Date.parse(x.at)>=from&&(!ft||x.type===ft)&&(!fs||x.status===fs)&&(!fa||x.area===fa)&&(!fc||x.category===fc)&&(!fl||x.loc===fl)&&(!q||[x.ref,x.site,x.ro,x.mobile,x.message,x.category,x.name,x.district].join(' ').toLowerCase().includes(q)));
+  const c=shown.filter(x=>x.type==='Complaint'),n=s=>c.filter(x=>x.status===s).length,fb=shown.filter(x=>x.type==='Feedback'),rt=fb.map(x=>+x.rating).filter(Boolean);
+  $('#nums').innerHTML=`<div class="hot"><strong>${n('Open')}</strong><span>Open complaints</span></div><div><strong>${n('In progress')}</strong><span>In progress</span></div><div><strong>${n('Closed')}</strong><span>Closed</span></div><div><strong>${fb.length}</strong><span>Feedback received</span></div><div><strong>${rt.length?(rt.reduce((a,b)=>a+b,0)/rt.length).toFixed(1):'–'}</strong><span>Average rating of 5</span></div>`;
+  $('#list').innerHTML=!shown.length?`<p class="empty">${data.length?'Nothing matches these filters.':'No complaints or feedback yet. Entries appear here as customers submit them.'}</p>`:
+  `<table><thead><tr><th style="width:19%">Reference</th><th style="width:26%">Outlet</th><th>Complaint or feedback</th><th style="width:14%">Location check</th><th style="width:14%">Status</th></tr></thead><tbody>${shown.slice(0,max).map(x=>`<tr data-r="${esc(x.ref)}"><td><button class="ref">${esc(x.ref)}</button><small>${when(x.at)}</small></td><td>${esc(x.site)}<small>RO ${esc(x.ro)} · ${esc(x.area)}</small></td><td>${x.type==='Complaint'?`<b>${esc(x.category)}</b>`:`<b>${head(x)}</b>`}<span class="clip">${esc(x.message)}</span>${x.photos?`<small>${x.photos} photo${x.photos>1?'s':''}</small>`:''}</td><td>${esc(x.loc)}${x.dist!==''?`<small>${esc(x.dist)} m from outlet</small>`:''}</td><td><span class="st ${esc(String(x.status).split(' ')[0])}">${esc(x.status)}</span></td></tr>`).join('')}</tbody></table>${shown.length>max?`<p class="empty" style="padding:14px"><button class="btn alt" id="more">Show more (${shown.length-max} left)</button></p>`:''}`;
+  const m=$('#more');if(m)m.onclick=()=>{max+=100;draw()};
+  bars('#bt',c,x=>x.category,x=>x);bars('#bo',c,x=>x.ro,k=>c.find(x=>x.ro==k).site,1);
+}
+function bars(el,l,key,lab,click){
+  const m={};l.forEach(x=>m[key(x)]=(m[key(x)]||0)+1);const a=Object.entries(m).sort((x,y)=>y[1]-x[1]).slice(0,7),top=a[0]?a[0][1]:1,tag=click?'button':'div';
+  $(el).innerHTML=a.map(([k,n])=>`<${tag} class="b" ${click?`data-q="${esc(k)}"`:''}><span>${esc(lab(k))}</span><b>${n}</b><i style="--w:${n/top*100}%"></i></${tag}>`).join('')||'<p class="sm">No complaints in this view.</p>';
+}
+$('#bo').onclick=e=>{const b=e.target.closest('[data-q]');if(b){$('#q').value=b.dataset.q;draw()}};
+['q','fd','ft','fs','fa','fc','fl'].forEach(i=>$('#'+i).addEventListener('input',()=>{max=100;draw()}));
+$('#list').onclick=e=>{const r=e.target.closest('[data-r]');if(r)open_(data.find(x=>x.ref===r.dataset.r))};
+function open_(x){
+  const d=$('#dlg'),cp=x.type==='Complaint';
+  d.innerHTML=`<div class="dh"><div><h1>${esc(x.site)}</h1><span>${esc(x.ref)} · ${when(x.at)}</span></div><button aria-label="Close" id="dx">×</button></div><div class="db">
+  <p><b>${cp?esc(x.category):head(x)}</b></p>${x.message?`<p class="msg">${esc(x.message)}</p>`:''}<div class="pics" id="pics">${x.photos?'Loading photos…':''}</div>
+  <dl><dt>Customer</dt><dd>${esc(x.name)||'Not given'}${/^\d{10}$/.test(x.mobile)?` · <a href="tel:+91${x.mobile}">${x.mobile}</a>`:''}</dd><dt>RO ID</dt><dd>${esc(x.ro)}, ${esc(x.district)}</dd><dt>Sales area</dt><dd>${esc(x.area)}</dd><dt>Sales Officer</dt><dd>${esc(x.so)}</dd><dt>Engg. Officer</dt><dd>${esc(x.eo)}</dd><dt>Location check</dt><dd>${esc(x.loc)}${x.dist!==''?`, ${esc(x.dist)} m from outlet`:''}</dd>${x.by?`<dt>Last update</dt><dd>${esc(x.by)}, ${when(x.byAt)}</dd>`:''}</dl>
+  ${cp?`<form class="act" id="uf"><label>Status<select id="us">${['Open','In progress','Closed'].map(s=>`<option ${s===x.status?'selected':''}>${s}</option>`).join('')}</select></label><label>Office remark<textarea id="ur" maxlength="1000">${esc(x.remark)}</textarea></label><p class="err" id="ue" role="alert" hidden></p><button class="btn">Save</button></form>`:''}</div>`;
+  $('#dx').onclick=()=>d.close();if(!d.open)d.showModal();
+  if(cp)$('#uf').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('button');b.disabled=true;b.textContent='Saving…';say('#ue');
+    try{const r=await api({action:'update',token,ref:x.ref,status:$('#us').value,remark:$('#ur').value});data[data.findIndex(y=>y.ref===x.ref)]=r.entry;draw();d.close()}catch(z){say('#ue',z.message);b.disabled=false;b.textContent='Save'}};
+  if(x.photos)Promise.all([...Array(x.photos)].map((_,i)=>api({action:'photo',token,ref:x.ref,index:i}))).then(a=>{const p=$('#pics');if(p&&d.innerHTML.includes(x.ref))p.innerHTML=a.map((r,i)=>`<img alt="Customer photo ${i+1}" src="data:image/jpeg;base64,${esc(r.data)}">`).join('')}).catch(z=>{const p=$('#pics');if(p)p.textContent=z.message});
+}
+$('#csv').onclick=()=>{
+  const cell=v=>{v=String(v??'');if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
+  const H=[['ref','Reference'],['at','Received'],['type','Type'],['ro','RO ID'],['site','Outlet'],['district','District'],['area','Sales area'],['so','Sales officer'],['eo','Engineering officer'],['category','Category'],['rating','Rating'],['message','Message'],['name','Customer'],['mobile','Mobile'],['loc','Location check'],['dist','Distance m'],['status','Status'],['remark','Office remark'],['by','Updated by'],['byAt','Updated at']];
+  const out='\ufeff'+[H.map(h=>cell(h[1])),...shown.map(x=>H.map(h=>cell(/^(at|byAt)$/.test(h[0])?when(x[h[0]]):x[h[0]])))].map(r=>r.join(',')).join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/csv'}));a.download='site_qr_entries.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+};
+setInterval(()=>{if(token&&!document.hidden&&!$('#dlg').open)load().catch(()=>{})},60000);
+if(token)load().catch(()=>{});
+</script>
+</body>
+</html>
